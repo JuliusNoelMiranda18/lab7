@@ -11,11 +11,10 @@ export default function ProfilePage() {
     { name: 'Next.js', color: '#fff', bg: '#000', letter: 'N' },
     { name: 'TypeScript', color: '#3178C6', bg: '#fff', letter: 'TS' },
   ];
-  
 
   const doubled = [...techIcons, ...techIcons];
 
-  return ( 
+  return (
     <div className="min-h-screen text-white flex flex-col">
       {/* Hero Section - Adjusted py-12 to pt-4 (moves it up) and gap-10 to gap-4 (brings elements closer) */}
       <div className="flex flex-col md:flex-row items-start justify-center flex-1 px-4 md:px-32 pt-12 pb-12 gap-5 md:gap-60">
